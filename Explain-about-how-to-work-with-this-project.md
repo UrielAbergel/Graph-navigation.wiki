@@ -22,7 +22,7 @@ The main function in the class is - addNode and connect.
 addNode - just add node to the graph, and defines a unique key to the node.
 connect - connect two nodes with edge.
 
-*class Graph_Algo
+# class Graph_Algo
 The class has several algorithms, which are implemented on a graph.
 The algorithms are:
  1. init - one from exist graph, the second from file. (using serilazible)
