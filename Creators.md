@@ -1,0 +1,6 @@
+## A little about ourselves
+### Hello my name is Uriel I am currently in a student position at Ariel University, 24 years old and currently in my second  year of study
+### Hello my name is Yair I am currently 24-year-old student at university
+
+## The form of project writing
+### Project writing was done equally, between me and Yair, thinking about the algorithm in the project was done together,  writing was done by both of us and then updating each other with changes made
