@@ -28,8 +28,13 @@ remove node/edge - remove by the src dest or the x,y
 
 ## Example of the gui:
 - Normal graph without any algorithm changes
+
 <img width="525" alt="‏‏לכידה" src="https://user-images.githubusercontent.com/55833857/71784564-6a9b1080-2ffd-11ea-84bc-5063b5e6d692.PNG">
+
 - A window view that comes out in each action, this is that of the TSP algorithm where it returns the results of all the vertices it visited
+
 <img width="524" alt="‏‏לכי2דה" src="https://user-images.githubusercontent.com/55833857/71784569-72f34b80-2ffd-11ea-987b-b70b2b7ba082.PNG">
+
 - As a fire they run an algorithm that goes and needs the way it goes, the road will turn green and draw a small truck (the postman) to draw where the route we came
+
 <img width="523" alt="‏‏לכ2222ידה" src="https://user-images.githubusercontent.com/55833857/71784574-7b4b8680-2ffd-11ea-8052-4916a92554e9.PNG">
