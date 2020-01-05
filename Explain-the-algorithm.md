@@ -12,6 +12,8 @@ The algorithm has the option of returning all vertices as ArrayList in O1's comp
 
 # Algo Graph algorithm
 - isConnected : 
+The algorithm initially checks all the vertices that are close to it and sees if they can reach everyone, then the next vertex checks whether they can reach everyone and so on until the last vertex
+If every vertex is able to connect to everyone returns a positive value
 
 - shortestPathDist : Checks the shortest way from apex to apex and returns an int value, where the same value is the trip between edges. The algorithm uses the Diaxtra source algorithm
 The algorithm performs the Diaxtra algorithm with some enhancement so that each time it asks who the smallest side is and so updates until it reaches its side this algorithm's complexity is O [N] best case
