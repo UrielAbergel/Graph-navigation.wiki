@@ -1,10 +1,10 @@
 We created a little gui for the user.
 The gui represent all the aspects in the graph.
 The gui is multi options, such as:
-1. add and remove node
-2. add and remove edge
-3. use all the algorithem.
-4. save and load.
+1. Add and remove node
+2. Add and remove edge
+3. Use all the algorithem.
+4. Save and load.
 
 ## Example of the gui:
 <img width="525" alt="‏‏לכידה" src="https://user-images.githubusercontent.com/55833857/71784564-6a9b1080-2ffd-11ea-84bc-5063b5e6d692.PNG">
